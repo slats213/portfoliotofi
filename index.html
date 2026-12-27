@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO STUDIO — Gothic Archive</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-nav">
+        <div class="container nav-inner">
+            <a href="#hero" class="brand">
+                <div class="logo-box">
+                    <img src="c:\Users\NBDimona\OneDrive\Desktop\logo.jpg" alt="лого" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+                    <span id="logoFallback" class="logo-fallback">Т</span>
+                </div>
+                <span class="brand-name">PORTFOLIO <span>STUDIO</span></span>
+            </a>
+
+            <nav class="top-links">
+                <a href="#about">О себе</a>
+                <a href="#sections">15 Разделов</a>
+                <a href="#archive">Работы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="auth-panel">
+                <span id="userStatus"></span>
+                <button type="button" class="goth-btn goth-btn-silver" id="uploadTopBtn" style="display:none;">
+                    <span>+ Загрузить</span>
+                </button>
+                <button type="button" class="goth-btn goth-btn-crimson" id="authBtn">
+                    <span>Вход / Регистрация</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <div class="hero-kicker">† ТВОРЧЕСКАЯ МАСТЕРСКАЯ И АРХИВ †</div>
+                <h1 class="hero-title">
+                    <span class="gothic-script">Portfolio</span><br>
+                    Studio
+                </h1>
+                <p class="hero-lead">
+                    Дизайн, визуальное искусство, сценические проекты и учебные материалы с 5 по 11 класс.
+                </p>
+                <div class="hero-actions">
+                    <button type="button" class="goth-btn goth-btn-crimson" id="heroActionBtn">
+                        <span>• Открыть доступ к архиву</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-art-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    <img src="hero.jpg" alt="Атмосферный арт" class="hero-photo" onerror="this.style.display='none';">
+                    <div class="hero-art-inner">
+                        <div class="art-monogram">Т</div>
+                        <div class="art-caption">DARK ROMANTICISM &amp; DESIGN</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-heading">PORTFOLIO — мастерская с характером</h2>
+            <div class="about-columns">
+                <p>
+                    Мы отличаемся от шаблонных студий концептуальным подходом к каждому проекту. Готовая работа — будь то графический дизайн, архитектура, костюм или сценический образ — должна точно отражать идею и эстетику.
+                </p>
+                <p>
+                    Здесь собраны 15 направлений дизайна, творческих проектов, выездных мероприятий, а также авторские конспекты и материалы для учеников 5–11 классов. Пройдите регистрацию, чтобы разблокировать все разделы архива.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sections" class="directions-section">
+        <div class="container">
+            <div class="heading-row">
+                <h2 class="section-heading">РАЗДЕЛЫ АРХИВА</h2>
+                <span class="access-badge" id="accessBadge">🔒 Доступ закрыт — войдите по почте</span>
+            </div>
+            <div class="sections-grid" id="sectionsGrid"></div>
+        </div>
+    </section>
+
+    <section id="archive" class="archive-section">
+        <div class="container">
+            <div class="archive-box">
+                <div class="frame-corner tl"></div>
+                <div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div>
+                <div class="frame-corner br"></div>
+
+                <div class="archive-header">
+                    <div>
+                        <div class="archive-sub">ВЫБРАННЫЙ РАЗДЕЛ</div>
+                        <h2 id="activeSectionTitle">I. Обо мне</h2>
+                    </div>
+                    <button type="button" class="goth-btn goth-btn-crimson" id="addMaterialBtn" style="display:none;">
+                        <span>+ Добавить материал</span>
+                    </button>
+                </div>
+
+                <div id="sectionContent"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts" class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <span class="gothic-script">Portfolio</span> Studio
+                </div>
+                <p class="footer-note">• Все права защищены</p>
+                <p class="footer-note">• Творческое портфолио и конспекты</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-links-title">МЫ В СОЦИАЛЬНЫХ СЕТЯХ</div>
+                <div class="social-dots">
+                    <a href="https://t.me/Toifetunchic_1313" title="Telegram">TG</a>
+                    <a href="https://vk.ru/toifetun" title="VK">VK</a>
+                    <a href="https://youtube.com/channel/UCPtu9Vy004jHenlNOJXNHew?si=UjSGVWKuWo7rQX1s" title="YouTube">YT</a>
+                    <a href="https://www.tiktok.com/@toifetun_1313" title="tiktok">tikto</a>
+                    <a href="https://discordapp.com/users/1231989081987219527" title="doscord">dc</a>
+                    <a href="https://www.reddit.com/u/Tofifi_toifetun1314/s/zmqeg2TH4K" title="reddit">rd</a>
+                    <a href="https://boosty.to/toifetunnesadina" title="boosty">bst</a>
+                    <a href="https://www.instagram.com/toifetun1313?knvt=a2QyaDBhNjEwbTNt" title="instogram">in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="authModal">
+    <footer id="contacts" class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <span class="gothic-script">Portfolio</span> Studio
+                </div>
+                <p class="footer-note">• Все права защищены</p>
+                <p class="footer-note">• Творческое портфолио и конспекты</p>
+            </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+        <div class="modal">
+            <button type="button" class="modal-close" data-close="authModal">&times;</button>
+            <h2 class="modal-title">Вход и регистрация</h2>
+            <p class="modal-subtitle">Введите электронную почту и пароль, чтобы разблокировать все 15 разделов и загрузку работ.</p>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="emailInput">Электронная почта (Email)</label>
+                    <input type="email" id="emailInput" required placeholder="name@example.ru">
+                </div>
+                <div class="form-group">
+                    <label for="passInput">Пароль</label>
+                    <input type="password" id="passInput" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="goth-btn goth-btn-crimson goth-btn-full">
+                    <span>Открыть доступ</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="uploadModal">
+        <div class="modal">
+            <button type="button" class="modal-close" data-close="uploadModal">&times;</button>
+            <h2 class="modal-title">Добавить работу / конспект</h2>
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="uploadSectionSelect">Раздел (1–15)</label>
+                    <select id="uploadSectionSelect"></select>
+                </div>
+                <div class="form-group">
+                    <label for="itemTitle">Название проекта или темы конспекта</label>
+                    <input type="text" id="itemTitle" required placeholder="Например: Концепт-арт или Конспект по алгебре 9 класс">
+                </div>
+                <div class="form-group">
+                    <label for="itemType">Тип материала</label>
+                    <select id="itemType">
+                        <option value="image">Изображение</option>
+                        <option value="video">Видео (MP4)</option>
+                        <option value="doc">Ссылка на облако (Яндекс.Диск / Google Drive)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="itemUrl">Ссылка на файл или облако</label>
+                    <input type="url" id="itemUrl" placeholder="https://...">
+                </div>
+                <div class="form-group">
+                    <label for="itemFile">Или выберите файл с устройства</label>
+                    <input type="file" id="itemFile" accept="image/*,video/*,.pdf,.doc,.docx, .psd ">
+                </div>
+                <div class="form-group">
+                    <label for="itemDesc">Описание</label>
+                    <textarea id="itemDesc" rows="3" required placeholder="Краткое описание проекта или материала..."></textarea>
+                </div>
+                <button type="submit" class="goth-btn goth-btn-crimson goth-btn-full">
+                    <span>Опубликовать</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
